@@ -12,9 +12,9 @@ A responsive personal portfolio website showcasing my academic background, techn
 - Light and dark themes with saved theme preference.
 - Dedicated sections for About Me, Education, Technical Skills, Projects and Contact.
 - Mobile-friendly navigation and accessible page structure.
-- Basic SEO metadata for search engine visibility.
+<!--  - Basic SEO metadata for search engine visibility.  -->
 - Links to GitHub, LinkedIn and email.
-- Optional resume link.
+<!--  - Optional resume link.  -->
 - Lightweight implementation without external frameworks or build dependencies.
 
 ## Technologies Used
@@ -47,8 +47,8 @@ cd portfolio
 
 Open `index.html` in your web browser. No installation, package manager or build step is required.
 
-To enable the optional resume link, place `resume.pdf` in the repository root and set `SHOW_RESUME` to `true` in `index.html`.
-
+<!--  To enable the optional resume link, place `resume.pdf` in the repository root and set `SHOW_RESUME` to `true` in `index.html`. -->
+<!--
 ## Deployment
 
 The website can be hosted using GitHub Pages:
@@ -58,7 +58,7 @@ The website can be hosted using GitHub Pages:
 3. Select **Deploy from a branch** as the source.
 4. Select the publishing branch (typically `main`) and `/ (root)`.
 5. Click **Save**.
-
+-->
 ## AI Assistance
 
 This portfolio website was developed using HTML, CSS and JavaScript, with AI assistance from ChatGPT for design, development and optimization.
