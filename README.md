@@ -33,7 +33,7 @@ A responsive personal portfolio website showcasing my academic background, techn
 portfolio/
 ├── index.html   # Website markup, styles and JavaScript
 ├── README.md    # Project documentation
-└── resume.pdf   # Optional resume (not included)
+└── resume.pdf   # resume 
 ```
 
 ## Getting Started
