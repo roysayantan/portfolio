@@ -1,45 +1,74 @@
 # Sayantan Roy | Personal Portfolio
 
-A responsive personal portfolio showcasing my academic background, technical skills, projects and professional interests in computer science and engineering.
+A responsive personal portfolio website showcasing my academic background, technical skills, projects and professional interests in computer science and engineering, artificial intelligence and software development.
 
-**Live website:** [Portfolio](https://roysayantan.github.io/portfolio/)
+## Live Website
+
+[Visit my portfolio](https://roysayantan.github.io/portfolio/)
 
 ## Features
 
-- Responsive single-page design
-- Light and dark themes with a saved preference
-- About, Education, Skills, Projects and Contact sections
-- Resume, GitHub, LinkedIn and email links
-- Mobile navigation and keyboard accessibility
+- Clean, responsive single-page design for desktop, tablet and mobile devices.
+- Light and dark themes with saved theme preference.
+- Dedicated sections for About Me, Education, Technical Skills, Projects and Contact.
+- Mobile-friendly navigation and accessible page structure.
+- Basic SEO metadata for search engine visibility.
+- Links to GitHub, LinkedIn and email.
+- Optional resume link.
+- Lightweight implementation without external frameworks or build dependencies.
 
 ## Technologies Used
 
-HTML5, CSS3, basic JavaScript, Git, GitHub and GitHub Pages.
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Website structure and content |
+| CSS3 | Styling, layout and responsive design |
+| JavaScript | Theme switching and mobile navigation |
+| Git & GitHub | Version control and source code management |
+| GitHub Pages | Website hosting |
 
 ## Project Structure
 
-```
+```text
 portfolio/
-├── index.html   # Website markup, CSS and JavaScript
-└── README.md    # Project documentation
+├── index.html   # Website markup, styles and JavaScript
+├── README.md    # Project documentation
+└── resume.pdf   # Optional resume (not included)
 ```
 
 ## Getting Started
 
-Open `index.html` in a web browser. No build step or installation is required.
+Clone the repository:
 
-## GitHub Pages
+```bash
+git clone https://github.com/roysayantan/portfolio.git
+cd portfolio
+```
 
-Replace the existing root `index.html` in the portfolio repository with this file. Replace the README if desired. Commit the changes to the branch used by GitHub Pages.
+Open `index.html` in your web browser. No installation, package manager or build step is required.
+
+To enable the optional resume link, place `resume.pdf` in the repository root and set `SHOW_RESUME` to `true` in `index.html`.
+
+## Deployment
+
+The website can be hosted using GitHub Pages:
+
+1. Open the repository on GitHub.
+2. Navigate to **Settings → Pages**.
+3. Select **Deploy from a branch** as the source.
+4. Select the publishing branch (typically `main`) and `/ (root)`.
+5. Click **Save**.
 
 ## AI Assistance
 
-Designed and developed with AI assistance from ChatGPT.
+This portfolio website was developed using HTML, CSS and JavaScript, with AI assistance from ChatGPT for design, development and optimization.
 
 ## Connect with Me
 
 - [GitHub](https://github.com/roysayantan)
-- [LinkedIn](https://linkedin.com/in/roy-sayantan/)
+- [LinkedIn](https://www.linkedin.com/in/roy-sayantan/)
 - [Portfolio](https://roysayantan.github.io/portfolio/)
 
-© Sayantan Roy. All rights reserved.
+## Copyright
+
+© 2026 Sayantan Roy. All rights reserved.
